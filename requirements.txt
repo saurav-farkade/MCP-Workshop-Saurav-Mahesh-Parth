@@ -1,0 +1,4 @@
+mcp
+uv
+pymongo
+python-dotenv
